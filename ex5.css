@@ -1,0 +1,16 @@
+.red {
+    color: red;
+    margin-bottom: 10px;
+}
+.yellow{
+    background-color: rgb(237, 237, 207);
+    color: black;
+    padding-left: 10px;
+    border-left: 6px solid orange;
+}
+.orange{
+    color: orange;
+}
+.container {
+    width: 650px;  
+}
